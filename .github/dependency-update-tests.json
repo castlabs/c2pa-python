@@ -1,0 +1,16 @@
+{
+  "tests": [
+    {
+      "paths": [
+        ""
+      ],
+      "checks": [
+        "Check code format",
+        "Test Linux built wheel*",
+        "Test Windows built wheel*",
+        "Test macOS built wheels*"
+      ]
+    }
+  ],
+  "exempt_paths": []
+}
