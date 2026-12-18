@@ -12,6 +12,7 @@
   `stardustproof/main`. That code is reviewed and fixed upstream, and a fix
   reaches this branch with the next merge-up, so findings on it belong
   upstream. Still review castlabs' own files (files upstream does not have,
-  such as this one, `AGENTS.md`, `CLAUDE.md`, `.github/percival.yml` and the
+  such as this one, `CLAUDE.md`, `.github/percival.yml` and the
   dependency-update workflow and its mapping), any change the fork makes to
-  upstream's files, and how merge conflicts were resolved.
+  upstream's files (such as castlabs' sections in `AGENTS.md`, which upstream
+  also has), and how merge conflicts were resolved.
